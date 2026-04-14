@@ -1,0 +1,48 @@
+{
+  "casos": [
+    {
+      "id": "admisiones-becas",
+      "nombre": "Admisión y becas universitarias",
+      "descripcion": "Evaluación inicial de solicitudes de acceso y ayuda económica en una universidad.",
+      "contexto_inicial": "La universidad ha recibido 420 solicitudes para 180 plazas y 60 becas parciales. El comité necesita una preclasificación objetiva antes de la revisión final.",
+      "decision_a_tomar": "Determinar si la solicitud pasa a admisión directa, lista de espera, revisión adicional o propuesta de beca.",
+      "datos_disponibles": "Nota media, renta familiar declarada, documentación entregada, carta de motivación, méritos académicos y plazas disponibles por programa.",
+      "restricciones": "Debe cumplirse la normativa interna, evitar sesgos, justificar la decisión y respetar los plazos de resolución.",
+      "metricas_o_volumen": "420 solicitudes, 180 plazas, 60 becas, plazo máximo de revisión: 10 días.",
+      "advertencia_riesgo_principal": "Riesgo de decisiones poco trazables o inconsistentes entre expedientes similares."
+    },
+    {
+      "id": "soporte-ti",
+      "nombre": "Tickets internos de soporte TI",
+      "descripcion": "Priorización de incidencias técnicas internas según urgencia e impacto.",
+      "contexto_inicial": "El equipo de TI recibe tickets de varias áreas de la empresa. En horas punta se acumulan incidencias y no todas pueden atenderse al mismo tiempo.",
+      "decision_a_tomar": "Clasificar el ticket y decidir si se resuelve en nivel 1, se escala o se trata como prioridad alta.",
+      "datos_disponibles": "Área afectada, servicio impactado, número de usuarios afectados, descripción del problema, hora de apertura, historial de incidencias y criticidad del sistema.",
+      "restricciones": "No se deben cerrar tickets sin evidencia, hay SLA internos y debe protegerse la continuidad operativa.",
+      "metricas_o_volumen": "75 tickets diarios, 4 técnicos, SLA objetivo: primera respuesta en 30 minutos para incidencias críticas.",
+      "advertencia_riesgo_principal": "Riesgo de priorizar mal y dejar sin atender una incidencia con alto impacto real."
+    },
+    {
+      "id": "devoluciones-fraude",
+      "nombre": "Devoluciones y fraude en e-commerce",
+      "descripcion": "Revisión de devoluciones para detectar patrones de fraude sin perjudicar al cliente legítimo.",
+      "contexto_inicial": "La tienda online ha detectado un aumento de devoluciones atípicas en productos de valor medio y alto. Se quiere filtrar mejor qué casos aprobar automáticamente y cuáles revisar.",
+      "decision_a_tomar": "Decidir si la devolución se aprueba, pasa a revisión manual o se bloquea por riesgo.",
+      "datos_disponibles": "Historial del cliente, número de devoluciones previas, valor del pedido, método de pago, dirección de envío, plazo desde la compra y motivo declarado.",
+      "restricciones": "Deben cumplirse las políticas de devolución, reducir fraude, evitar falsos positivos y mantener una experiencia razonable para el cliente.",
+      "metricas_o_volumen": "320 devoluciones al mes, tasa histórica de fraude estimada: 3,5 %, coste medio por revisión manual: 6 euros.",
+      "advertencia_riesgo_principal": "Riesgo de bloquear clientes legítimos o aprobar devoluciones fraudulentas por falta de contexto."
+    },
+    {
+      "id": "documentacion-corporativa",
+      "nombre": "Asistente interno de documentación corporativa",
+      "descripcion": "Apoyo a empleados para localizar y resumir información fiable desde documentación interna.",
+      "contexto_inicial": "La empresa tiene políticas, procedimientos y manuales repartidos en varias carpetas y versiones. Los empleados formulan preguntas repetidas y necesitan respuestas rápidas y verificables.",
+      "decision_a_tomar": "Determinar si se puede responder con la documentación disponible, si hace falta más evidencia o si debe escalarse a una persona responsable.",
+      "datos_disponibles": "Consulta del empleado, documentos relacionados, fecha de versión, área propietaria, palabras clave y nivel de vigencia conocido.",
+      "restricciones": "Solo se puede responder con documentación validada, debe indicarse la fuente y evitar contenido inventado o desactualizado.",
+      "metricas_o_volumen": "1.200 documentos internos, 90 consultas recurrentes al mes, 6 áreas responsables de contenido.",
+      "advertencia_riesgo_principal": "Riesgo de responder con una versión obsoleta o con una interpretación no validada."
+    }
+  ]
+}

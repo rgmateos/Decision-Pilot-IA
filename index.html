@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Decision Pilot IA: aplicación educativa para estructurar decisiones complejas mediante prompts."
+  />
+  <title>Decision Pilot IA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Miniaplicación educativa</p>
+      <h1>Decision Pilot IA</h1>
+      <p class="intro">
+        Esta aplicación ayuda a estructurar decisiones complejas a partir de un caso,
+        el contexto, los datos disponibles y las restricciones, para generar un prompt
+        claro, útil y reutilizable.
+      </p>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <section class="app-layout" aria-label="Generador de prompts para decisiones complejas">
+        <section class="panel panel-form" aria-labelledby="form-title">
+          <h2 id="form-title">Definir el caso</h2>
+          <p class="section-text">
+            Completa la información mínima para construir un prompt mejor estructurado.
+          </p>
+
+          <form id="decision-form" novalidate>
+            <div class="form-group">
+              <label for="caseSelect">Selecciona un caso</label>
+              <select id="caseSelect" name="caseSelect" required>
+                <option value="">Elige una opción</option>
+                <option value="admisiones-becas">Admisión y becas universitarias</option>
+                <option value="soporte-ti">Tickets internos de soporte TI</option>
+                <option value="devoluciones-fraude">Devoluciones y fraude en e-commerce</option>
+                <option value="documentacion-corporativa">Asistente interno de documentación corporativa</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contexto">Contexto</label>
+              <textarea
+                id="contexto"
+                name="contexto"
+                rows="5"
+                placeholder="Describe la situación general, el entorno y el problema que se quiere analizar."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="decision">Decisión a tomar</label>
+              <textarea
+                id="decision"
+                name="decision"
+                rows="4"
+                placeholder="Indica qué decisión concreta debe ayudar a estructurar la aplicación."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="datos">Datos disponibles</label>
+              <textarea
+                id="datos"
+                name="datos"
+                rows="5"
+                placeholder="Incluye criterios, métricas, documentos, evidencias o información ya disponible."
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="restricciones">Restricciones</label>
+              <textarea
+                id="restricciones"
+                name="restricciones"
+                rows="4"
+                placeholder="Añade límites, condiciones, políticas, plazos o requisitos que deban respetarse."
+              ></textarea>
+            </div>
+
+            <div class="actions" aria-label="Acciones del formulario">
+              <button type="button" id="generatePromptBtn">Generar prompt final</button>
+              <button type="button" id="copyPromptBtn">Copiar prompt</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel panel-output" aria-labelledby="output-title">
+          <h2 id="output-title">Prompt generado</h2>
+          <p class="section-text">
+            Aquí aparecerá el prompt final listo para revisar, copiar o reutilizar.
+          </p>
+
+          <div class="output-box" aria-live="polite" aria-atomic="true">
+            <pre id="promptOutput">Todavía no se ha generado ningún prompt.</pre>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <section class="footer-info" aria-label="Información del proyecto">
+        <p><strong>Autores:</strong> Equipo del proyecto Decision Pilot IA</p>
+        <p>
+          <strong>Repositorio:</strong>
+          <a
+            href="https://github.com/usuario/decision-pilot-ia"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver proyecto en GitHub
+          </a>
+        </p>
+      </section>
+    </div>
+  </footer>
+
+  <script src="prompts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
